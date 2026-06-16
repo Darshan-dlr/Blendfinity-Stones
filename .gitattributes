@@ -1,0 +1,12 @@
+# ─── Git LFS — large binary assets ───────────────────────────────────────────
+# Run `git lfs install` once before your first commit to enable LFS.
+# Then `git lfs track` is already configured here for these types.
+
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.hdr   filter=lfs diff=lfs merge=lfs -text
+*.exr   filter=lfs diff=lfs merge=lfs -text
+
+# Stone thumbnail images (also tracked via LFS because they are binary)
+endGameCoPilot/assets/images/*.jpg  filter=lfs diff=lfs merge=lfs -text
+endGameCoPilot/assets/images/*.jpeg filter=lfs diff=lfs merge=lfs -text
+endGameCoPilot/assets/images/*.png  filter=lfs diff=lfs merge=lfs -text
