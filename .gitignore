@@ -10,7 +10,7 @@ build/
 
 # ─── Blender ──────────────────────────────────────────────────────────────────
 # Large binary asset files are tracked via Git LFS (see .gitattributes).
-# Place your personal copies under endGameCoPilot/assets/blends/ locally.
+# Place your personal copies under blendfinity_stones/assets/blends/ locally.
 *.blend1
 *.blend2
 

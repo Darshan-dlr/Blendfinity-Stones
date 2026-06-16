@@ -1,3 +1,7 @@
+# ─── Line endings (suppress CRLF warnings on Windows) ────────────────────────
+# Git will normalise line endings automatically for all text files.
+* text=auto
+
 # ─── Git LFS — large binary assets ───────────────────────────────────────────
 # Run `git lfs install` once before your first commit to enable LFS.
 # Then `git lfs track` is already configured here for these types.
@@ -7,6 +11,6 @@
 *.exr   filter=lfs diff=lfs merge=lfs -text
 
 # Stone thumbnail images (also tracked via LFS because they are binary)
-endGameCoPilot/assets/images/*.jpg  filter=lfs diff=lfs merge=lfs -text
-endGameCoPilot/assets/images/*.jpeg filter=lfs diff=lfs merge=lfs -text
-endGameCoPilot/assets/images/*.png  filter=lfs diff=lfs merge=lfs -text
+blendfinity_stones/assets/images/*.jpg  filter=lfs diff=lfs merge=lfs -text
+blendfinity_stones/assets/images/*.jpeg filter=lfs diff=lfs merge=lfs -text
+blendfinity_stones/assets/images/*.png  filter=lfs diff=lfs merge=lfs -text
