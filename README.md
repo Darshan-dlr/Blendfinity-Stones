@@ -1,5 +1,5 @@
 <div align="center">
-
+ 
 ```
 ██████╗ ██╗     ███████╗███╗   ██╗██████╗ ███████╗██╗███╗   ██╗██╗████████╗██╗   ██╗
 ██╔══██╗██║     ██╔════╝████╗  ██║██╔══██╗██╔════╝██║████╗  ██║██║╚══██╔══╝╚██╗ ██╔╝
@@ -32,7 +32,7 @@
 
 > *"With the Blendfinity Stones, I can finally do what needs to be done."*
 
-[![Watch Blendfinity Stones Demo on YouTube](assets/images/thumbnail.png)](https://youtu.be/TfgmgaLwpZk?si=-Q6GD-tHjRzvk5RA)
+[![Watch Blendfinity Stones Demo on YouTube](blendfinity_stones/assets/images/thumbnail.png)](https://youtu.be/TfgmgaLwpZk?si=-Q6GD-tHjRzvk5RA)
 
 *▶ Click to watch the full demo on YouTube*
 
@@ -102,11 +102,11 @@ endGameCoPilotTrial/
 │
 ├── 📄 .gitignore                          ← Ignores caches, temp files
 ├── 📄 .gitattributes                      ← Git LFS tracking for binary assets
+├── 📄 README.md                           ← This file!
 ├── 🐍 main.py                             ← Original monolithic prototype (for reference)
 │
 └── 📦 blendfinity_stones/                 ← The installable Blender add-on
     ├── 📄 __init__.py                     ← bl_info + register/unregister entry point
-    ├── 📄 README.md
     │
     ├── 🗂️ assets/
     │   ├── 🖼️ images/                     ← Stone thumbnail images (Git LFS)
